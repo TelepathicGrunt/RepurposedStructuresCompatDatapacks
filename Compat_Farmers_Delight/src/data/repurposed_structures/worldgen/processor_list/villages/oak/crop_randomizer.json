@@ -7,7 +7,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "minecraft:melon_stem"
+            "id": "minecraft:melon_stem"
           },
           "input_predicate": {
             "block": "minecraft:wheat",
@@ -23,7 +23,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "minecraft:pumpkin_stem"
+            "id": "minecraft:pumpkin_stem"
           },
           "input_predicate": {
             "block": "minecraft:wheat",
@@ -39,7 +39,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "minecraft:potatoes"
+            "id": "minecraft:potatoes"
           },
           "input_predicate": {
             "block": "minecraft:wheat",
@@ -55,7 +55,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "farmersdelight:tomatoes"
+            "id": "farmersdelight:tomatoes"
           },
           "input_predicate": {
             "block": "minecraft:wheat",
@@ -71,7 +71,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "minecraft:beetroots"
+            "id": "minecraft:beetroots"
           },
           "input_predicate": {
             "block": "minecraft:wheat",

@@ -7,7 +7,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "minecraft:pumpkin_stem"
+            "id": "minecraft:pumpkin_stem"
           },
           "input_predicate": {
             "block": "minecraft:wheat",
@@ -20,7 +20,7 @@
         },
         {
           "output_state": {
-            "Name": "minecraft:brown_mushroom"
+            "id": "minecraft:brown_mushroom"
           },
           "input_predicate": {
             "block": "minecraft:wheat",
@@ -33,7 +33,7 @@
         },
         {
           "output_state": {
-            "Name": "minecraft:red_mushroom"
+            "id": "minecraft:red_mushroom"
           },
           "input_predicate": {
             "block": "minecraft:wheat",
@@ -49,7 +49,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "minecraft:carrots"
+            "id": "minecraft:carrots"
           },
           "input_predicate": {
             "block": "minecraft:wheat",
@@ -65,7 +65,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "minecraft:beetroots"
+            "id": "minecraft:beetroots"
           },
           "input_predicate": {
             "block": "minecraft:wheat",

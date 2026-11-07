@@ -7,7 +7,7 @@
             "Properties": {
               "age": "1"
             },
-            "Name": "farmersdelight:red_mushroom_colony"
+            "id": "farmersdelight:red_mushroom_colony"
           },
           "input_predicate": {
             "block": "farmersdelight:red_mushroom_colony",
@@ -23,7 +23,7 @@
             "Properties": {
               "age": "2"
             },
-            "Name": "farmersdelight:red_mushroom_colony"
+            "id": "farmersdelight:red_mushroom_colony"
           },
           "input_predicate": {
             "block": "farmersdelight:red_mushroom_colony",
@@ -39,7 +39,7 @@
             "Properties": {
               "age": "3"
             },
-            "Name": "farmersdelight:red_mushroom_colony"
+            "id": "farmersdelight:red_mushroom_colony"
           },
           "input_predicate": {
             "block": "farmersdelight:red_mushroom_colony",
@@ -55,7 +55,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "farmersdelight:brown_mushroom_colony"
+            "id": "farmersdelight:brown_mushroom_colony"
           },
           "input_predicate": {
             "block": "farmersdelight:red_mushroom_colony",
@@ -71,7 +71,7 @@
             "Properties": {
               "age": "1"
             },
-            "Name": "farmersdelight:brown_mushroom_colony"
+            "id": "farmersdelight:brown_mushroom_colony"
           },
           "input_predicate": {
             "block": "farmersdelight:red_mushroom_colony",
@@ -87,7 +87,7 @@
             "Properties": {
               "age": "2"
             },
-            "Name": "farmersdelight:brown_mushroom_colony"
+            "id": "farmersdelight:brown_mushroom_colony"
           },
           "input_predicate": {
             "block": "farmersdelight:red_mushroom_colony",
@@ -103,7 +103,7 @@
             "Properties": {
               "age": "3"
             },
-            "Name": "farmersdelight:brown_mushroom_colony"
+            "id": "farmersdelight:brown_mushroom_colony"
           },
           "input_predicate": {
             "block": "farmersdelight:red_mushroom_colony",
@@ -116,7 +116,7 @@
         },
         {
           "output_state": {
-            "Name": "minecraft:air"
+            "id": "minecraft:air"
           },
           "input_predicate": {
             "block": "farmersdelight:red_mushroom_colony",

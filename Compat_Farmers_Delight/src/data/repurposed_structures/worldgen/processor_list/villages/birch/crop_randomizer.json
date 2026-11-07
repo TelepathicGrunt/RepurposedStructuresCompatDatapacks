@@ -7,7 +7,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "minecraft:carrots"
+            "id": "minecraft:carrots"
           },
           "input_predicate": {
             "block": "minecraft:wheat",
@@ -23,7 +23,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "minecraft:potatoes"
+            "id": "minecraft:potatoes"
           },
           "input_predicate": {
             "block": "minecraft:wheat",
@@ -39,7 +39,7 @@
             "Properties": {
               "age": "0"
             },
-            "Name": "farmersdelight:cabbages"
+            "id": "farmersdelight:cabbages"
           },
           "input_predicate": {
             "block": "minecraft:wheat",

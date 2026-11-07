@@ -5,7 +5,7 @@ import java.net.http.HttpRequest
 import java.net.http.HttpResponse
 
 plugins {
-    id "me.modmuss50.mod-publish-plugin" version "0.7.2"
+    id 'me.modmuss50.mod-publish-plugin' version '2.0.0-beta.2' apply false
 }
 
 Map<String, String> env = System.getenv()
@@ -81,8 +81,10 @@ subprojects {
                 }
 
                 if (env.CURSEFORGEKEY) {
-                    curseforge {
+                    curseforge('Curseforge') {
                         accessToken = env.CURSEFORGEKEY
+                        client = false
+                        server = true
 
                         projectId = projectUploadLocationsParsed["CurseForge"]
                         supportedMinecraftVersionsParsed.each { supportedMinecraftVersion ->
@@ -110,7 +112,7 @@ subprojects {
                 }
 
                 if (env.MODRINTH_TOKEN) {
-                    modrinth {
+                    modrinth('Modrinth') {
                         accessToken = env.MODRINTH_TOKEN
 
                         projectId = projectUploadLocationsParsed["Modrinth"]
